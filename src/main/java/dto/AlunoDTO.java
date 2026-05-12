@@ -14,6 +14,7 @@ public class AlunoDTO {
 	
 	public AlunoDTO() {
 	
+		this.cursoDTO = new CursoDTO();
 	}
 
 	public AlunoDTO(int registroAcademico, String nome, String sexo, CursoDTO cursoDTO, Date dataIngresso, int periodo,
